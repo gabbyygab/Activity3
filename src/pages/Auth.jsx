@@ -4,9 +4,12 @@ import SignupForm from "../components/signUpForm";
 import { toast } from "react-toastify";
 export default function BookingNestAuth() {
   const [isLogin, setIsLogin] = useState(true);
-
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const credentials = { email: "gab@gmail.com", password: 123456 };
   const handleLogin = (e) => {
     e.preventDefault();
+
     console.log("Login submitted");
     toast.success("Successfully Signed In!", { position: "top-right" });
   };
